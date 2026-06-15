@@ -1,15 +1,21 @@
 {
-	"type": "module",
-	"scripts": {
-		"start": "npm run build:ts && node dist/index.js",
-		"build:ts": "tsc",
-    "watch:ts": "tsc -w"
-	},
-	"dependencies": {
-		"fastify": "^5.8.5"
-	},
-	"devDependencies": {
-		"@types/node": "^25.9.3",
-		"typescript": "^6.0.3"
-	}
+  "type": "module",
+  "scripts": {
+    "start": "npm run build:ts && node dist/index.js",
+    "build:ts": "tsc",
+    "watch:ts": "tsc -w",
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix",
+    "fmt": "oxfmt",
+    "fmt:check": "oxfmt --check"
+  },
+  "dependencies": {
+    "fastify": "^5.8.5"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.3",
+    "oxfmt": "^0.54.0",
+    "oxlint": "^1.69.0",
+    "typescript": "^6.0.3"
+  }
 }
