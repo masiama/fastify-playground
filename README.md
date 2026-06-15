@@ -25,6 +25,15 @@ the void the moment the server restarts.
 - **Learned:** Building real application architecture by creating and
   registering custom Fastify plugins.
 
+### 3. 🚨 The Accidental Caps-Lock Jail
+
+The API acts like a yelling. If incoming request body contains a message that is
+entirely UPPERCASE, the server intercepts the request, overrides the
+destination, and throws you into a virtual "jail" endpoint that returns an ASCII
+art picture of a cop.
+
+- **Learned:** Fastify's lifecycle hooks.
+
 ## Getting Started
 
 1. Install dependencies:
