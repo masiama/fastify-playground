@@ -11,6 +11,9 @@ importers:
       fastify:
         specifier: ^5.8.5
         version: 5.8.5
+      typebox:
+        specifier: ^1.2.10
+        version: 1.2.10
     devDependencies:
       '@types/node':
         specifier: ^25.9.3
@@ -471,6 +474,9 @@ packages:
     resolution: {integrity: sha512-5DXWzE4Vz7xNHsv+xQ+MGfJYyC78Aok3tEr0MNwHoRf7vZnga1mQXZ4/Nsodld4VR6Wd+VhfmqnNrsRJyYPfrQ==}
     engines: {node: '>=20'}
 
+  typebox@1.2.10:
+    resolution: {integrity: sha512-JxRjKnERBRlQ9UmY31Kwvc25deamnG3YZNzOKaG8RntoyJdwhUeW9Ju3Hr3h6hdLK7yyngQbOv7qot62PHVuAg==}
+
   typescript@6.0.3:
     resolution: {integrity: sha512-y2TvuxSZPDyQakkFRPZHKFm+KKVqIisdg9/CZwm9ftvKXLP8NRWj38/ODjNbr43SsoXqNuAisEf1GdCxqWcdBw==}
     engines: {node: '>=14.17'}
@@ -820,6 +826,8 @@ snapshots:
   tinypool@2.1.0: {}
 
   toad-cache@3.7.1: {}
+
+  typebox@1.2.10: {}
 
   typescript@6.0.3: {}
 
