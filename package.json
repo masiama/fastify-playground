@@ -10,14 +10,14 @@
     "fmt:check": "oxfmt --check"
   },
   "dependencies": {
-    "fastify": "^5.8.5",
-    "fastify-plugin": "^6.0.0",
-    "typebox": "^1.2.10"
+    "fastify": "^5.12.8",
+    "fastify-plugin": "^6.0.1",
+    "typebox": "^1.4.7"
   },
   "devDependencies": {
-    "@types/node": "^25.9.3",
-    "oxfmt": "^0.54.0",
-    "oxlint": "^1.69.0",
-    "typescript": "^6.0.3"
+    "@types/node": "^26.6.10",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0",
+    "typescript": "^7.0.2"
   }
 }
